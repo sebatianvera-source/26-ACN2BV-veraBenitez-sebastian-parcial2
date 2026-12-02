@@ -1,5 +1,7 @@
 <?php
     include_once '../../componentes/tema.php';
+
+    require_once '../../acciones/conexion.php';
 ?>
 <!DOCTYPE html>
 <html lang="es" data-bs-theme="<?= $tema ?>">

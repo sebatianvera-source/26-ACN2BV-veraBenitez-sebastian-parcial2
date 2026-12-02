@@ -1,4 +1,6 @@
 <?php
+    $base = '/26-ACN2BV-veraBenitez-sebastian-parcial2/';
+
     $host = "localhost";
     $user = "root";
     $pass = "";

@@ -1,5 +1,4 @@
 <?php
-    $base = '/26-ACN2BV-veraBenitez-sebastian-parcial2/';
 
     function obtenerProductosDestacados($conexion) {
         $sql = "SELECT
