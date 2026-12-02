@@ -196,11 +196,11 @@
                                     ?>
                                     <div class="producto-card">
                                         <a
-                                            href="<?= $base ?>paginas/productos/producto.php?id=<?= (int) $productoActivo['id_producto'] ?>"
+                                            href="<?= $BASE_URL ?>paginas/productos/producto.php?id=<?= (int) $productoActivo['id_producto'] ?>"
                                         >
                                             <div class="producto-card-media">
                                                 <img
-                                                    src="<?= htmlspecialchars($base . $productoActivo['imagen']) ?>"
+                                                    src="<?= htmlspecialchars($BASE_URL . $productoActivo['imagen']) ?>"
                                                     alt="<?= htmlspecialchars($productoActivo['imagen_alt']) ?>"
                                                 >
                                             </div>
@@ -225,11 +225,11 @@
                             ?>
                             <div class="producto-card">
                                 <a
-                                    href="<?= $base ?>paginas/productos/producto.php?id=<?= (int) $producto['id_producto'] ?>"
+                                    href="<?= $BASE_URL ?>paginas/productos/producto.php?id=<?= (int) $producto['id_producto'] ?>"
                                 >
                                     <div class="producto-card-media">
                                         <img
-                                            src="<?= htmlspecialchars($base . $producto['imagen']) ?>"
+                                            src="<?= htmlspecialchars($BASE_URL . $producto['imagen']) ?>"
                                             alt="<?= htmlspecialchars($producto['imagen_alt']) ?>"
                                         >
                                     </div>

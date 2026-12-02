@@ -92,7 +92,7 @@
                                 <div>
                                     <img
                                         class="img-fluid"
-                                        src="<?= htmlspecialchars($base . $producto['ruta']) ?>"
+                                        src="<?= htmlspecialchars($BASE_URL . $producto['ruta']) ?>"
                                         alt="<?= htmlspecialchars($producto['alt']) ?>"
                                     >
                                 </div>

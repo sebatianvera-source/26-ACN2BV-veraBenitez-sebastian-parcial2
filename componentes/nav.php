@@ -4,9 +4,9 @@
     <nav class="navbar navbar-expand-lg bg-body-tertiary">
       <div class="container-fluid">
     
-        <a class="navbar-brand" href="<?=$base?>index.php">
-          <img src="<?=$base?>recursos/logoBullpadel.png" alt="Logo Bullpadel" class="d-none d-md-block">
-          <img src="<?=$base?>recursos/logoBullpadelMobile.png" alt="Logo Mobile Bullpadel" class="d-md-none">
+        <a class="navbar-brand" href="<?=$BASE_URL?>index.php">
+          <img src="<?=$BASE_URL?>recursos/logoBullpadel.png" alt="Logo Bullpadel" class="d-none d-md-block">
+          <img src="<?=$BASE_URL?>recursos/logoBullpadelMobile.png" alt="Logo Mobile Bullpadel" class="d-md-none">
         </a>
     
     
@@ -24,16 +24,16 @@
               <span class="material-symbols-outlined">account_circle</span>
             </button>
             <ul class="dropdown-menu dropdown-menu-end">
-              <li><a class="dropdown-item" href="<?=$base?>paginas/panel-de-administrador/panel-de-administrador.php">Panel de Administrador</a></li>
+              <li><a class="dropdown-item" href="<?=$BASE_URL?>paginas/panel-de-administrador/panel-de-administrador.php">Panel de Administrador</a></li>
               <li><hr class="dropdown-divider"></li>
-              <li><a class="dropdown-item" href="<?=$base?>paginas/inicio-sesion/inicio-sesion.php">Iniciar Sesión</a></li>
-              <li><a class="dropdown-item" href="<?=$base?>paginas/registrarse/registrarse.php">Registrarse</a></li>
+              <li><a class="dropdown-item" href="<?=$BASE_URL?>paginas/inicio-sesion/inicio-sesion.php">Iniciar Sesión</a></li>
+              <li><a class="dropdown-item" href="<?=$BASE_URL?>paginas/registrarse/registrarse.php">Registrarse</a></li>
             </ul>
           </div>
     
     
           <a
-            href="<?=$base?>paginas/carrito.php"
+            href="<?=$BASE_URL?>paginas/carrito.php"
             class="nav-link d-flex align-items-center"
             aria-label="Carrito"
             title="Carrito"
@@ -42,7 +42,7 @@
           </a>
     
           <form
-            action="<?=$base?>acciones/cambiar-tema.php"
+            action="<?=$BASE_URL?>acciones/cambiar-tema.php"
             method="POST"
             class="m-0"
           >
@@ -81,19 +81,19 @@
           <ul class="navbar-nav me-auto mb-2 mb-lg-0">
     
             <li class="nav-item">
-              <a class="nav-link" href="<?=$base?>index.php">
+              <a class="nav-link" href="<?=$BASE_URL?>index.php">
                 Inicio
               </a>
             </li>
     
             <li class="nav-item">
-              <a class="nav-link" href="<?=$base?>paginas/productos/productos.php">
+              <a class="nav-link" href="<?=$BASE_URL?>paginas/productos/productos.php">
                 Productos
               </a>
             </li>
     
             <li class="nav-item">
-              <a class="nav-link" href="<?=$base?>paginas/contacto/contacto.php">
+              <a class="nav-link" href="<?=$BASE_URL?>paginas/contacto/contacto.php">
                 Contacto
               </a>
             </li>
@@ -103,7 +103,7 @@
           <form
             class="d-flex flex-grow-1 my-2 my-lg-0 me-lg-3"
             role="search"
-            action="<?=$base?>paginas/productos/productos.php"
+            action="<?=$BASE_URL?>paginas/productos/productos.php"
             method="GET"
           >
             <div class="input-group">

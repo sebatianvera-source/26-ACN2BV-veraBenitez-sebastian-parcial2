@@ -1,5 +1,7 @@
 <?php
-    $base = '/26-ACN2BV-veraBenitez-sebastian-parcial2/';
+    $protocolo = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http'; 
+
+    $BASE_URL = $protocolo . '://' . $_SERVER['HTTP_HOST'] . '/26-ACN2BV-veraBenitez-sebastian-parcial2/';
 
     $host = "localhost";
     $user = "root";
